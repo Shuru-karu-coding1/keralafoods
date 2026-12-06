@@ -1,0 +1,6 @@
+{
+  "name": "Kerala Foods",
+  "description": "Authentic South Indian and Kerala cuisine ordering app with live order tracking and kitchen order queue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

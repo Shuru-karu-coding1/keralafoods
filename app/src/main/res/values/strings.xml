@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kerala Foods</string>
+    <string name="kitchen_subtitle">Authentic Malabar &amp; Travancore Kitchen</string>
+    <string name="search_placeholder">Search appam, sadya, karimeen…</string>
+    <string name="delivery_label">Delivery</string>
+    <string name="pickup_label">Pickup</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_tracker">Track Order</string>
+    <string name="nav_kitchen">Kitchen</string>
+    <string name="view_cart">View Cart</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="place_order">Place Order</string>
+    <string name="kitchen_queue_title">Kitchen Order Queue</string>
+    <string name="live_tracker_title">Order Tracker</string>
+    <string name="cart_checkout_title">Cart &amp; Checkout</string>
+</resources>
